@@ -1,0 +1,28 @@
+h1{
+    color: blue;
+    font-family:sans-serif;
+}
+a{color: red}
+a:hover{color:blue;}
+.style1{
+    text-indent: 32px;
+    color:black;
+}
+.style2{
+    font-family:sans-serif;
+    font-size: 20px;
+    border-left:5px solid red ;
+    border-bottom: 5px solid red;
+}
+ol{
+    line-height: 32px;
+}
+ul{
+    line-height: 32px;
+}
+.a1{text-decoration:line-through;}
+img{border:5px solid grey;
+}
+img:hover{border:5px solid pink}
+
+    
